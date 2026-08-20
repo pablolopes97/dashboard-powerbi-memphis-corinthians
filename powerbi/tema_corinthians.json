@@ -1,0 +1,75 @@
+{
+  "name": "Memphis no Corinthians | Dashboard Esportivo",
+  "dataColors": [
+    "#C8102E",
+    "#35B878",
+    "#C9A64B",
+    "#6C707A",
+    "#83051D",
+    "#F0E8D8"
+  ],
+  "background": "#0F1013",
+  "foreground": "#F7F7F4",
+  "tableAccent": "#C8102E",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 12,
+            "color": { "solid": { "color": "#F7F7F4" } }
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#17191E" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#343741" } },
+            "radius": 8
+          }
+        ],
+        "visualHeader": [{ "show": false }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#0F1013" } },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  },
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 18,
+      "color": "#F7F7F4"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#F7F7F4"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#AEB1B9"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 24,
+      "color": "#F7F7F4"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+﻿ordem,bloco,jogos,vitorias,empates,derrotas,pontos,pontos_por_jogo,aproveitamento_pct,gols_pro,gols_contra,saldo_gols,gols_pro_por_jogo,gols_contra_por_jogo,titularidades,minutos,gols_memphis,assistencias_memphis,participacoes_gol,gols_por_90,assistencias_por_90,participacoes_por_90,jogos_com_participacao,pct_jogos_com_participacao,participacoes_sobre_gols_time_pct
+1,Primeiros 20 jogos,20,14,3,3,45,2.25,75.0,44,22,22,2.2,1.1,14,1352,8,5,13,0.5325,0.3328,0.8654,12,60.0,29.5455
+2,Jogos 21 a 59,39,18,9,12,63,1.6154,53.8462,47,40,7,1.2051,1.0256,33,2843,8,9,17,0.2533,0.2849,0.5382,14,35.8974,36.1702
+3,Últimos 20 jogos,20,8,6,6,30,1.5,50.0,22,17,5,1.1,0.85,15,1246,4,1,5,0.2889,0.0722,0.3612,5,25.0,22.7273

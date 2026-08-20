@@ -1,0 +1,31 @@
+MEMPHIS NO CORINTHIANS: O QUE OS DADOS REVELAM?
+
+Depois do projeto sobre o Sport, apliquei a mesma metodologia para analisar o primeiro vínculo de Memphis Depay com o Corinthians.
+
+O objetivo foi transformar dados públicos de partidas em uma leitura visual sobre desempenho individual, impacto coletivo e evolução ao longo da passagem.
+
+Foram analisados 79 jogos, 5.441 minutos, 20 gols, 15 assistências e três títulos.
+
+Alguns dos principais resultados:
+
+• Memphis terminou o período com 35 participações em gols e média de 0,579 G+A por 90 minutos.
+
+• O Corinthians registrou 1,75 ponto por jogo durante o vínculo, contra 1,20 nos 15 jogos anteriores ao recorte.
+
+• Nos mata-matas, o time alcançou 2,13 pontos por jogo e Memphis participou de oito gols em 16 partidas.
+
+• Na Neo Química Arena, foram 28 vitórias em 49 jogos, com 65,31% de aproveitamento e saldo de 39 gols.
+
+• Quando Memphis marcou ou deu assistência, o Corinthians somou 22 vitórias, sete empates e apenas duas derrotas: 2,35 pontos por jogo.
+
+• A eficiência individual perdeu força com o tempo. O índice de G+A/90 caiu de 0,999 em 2024 para 0,550 em 2025 e 0,212 em 2026.
+
+A conclusão esportiva é que a passagem foi relevante: houve produção ofensiva, protagonismo em jogos decisivos e participação em um ciclo de três títulos. Ao mesmo tempo, os dados mostram que o impacto foi mais forte no início e perdeu eficiência ao longo do vínculo.
+
+Para construir o projeto, utilizei fontes públicas, Python para tratamento e validação, SQL para organização do modelo analítico e Power BI com medidas DAX para a apresentação dos indicadores.
+
+Também utilizei LLMs como copilotos durante a pesquisa, estruturação, geração e revisão de código. Os dados, cálculos e conclusões foram conferidos antes da publicação, com 15 de 15 testes de validação aprovados.
+
+Qual foi a sua leitura sobre a passagem de Memphis pelo Corinthians?
+
+#PowerBI #DataAnalytics #FootballAnalytics #Python #SQL #DAX #Corinthians #MemphisDepay #InteligenciaArtificial #Portfolio #AnaliseDeDados

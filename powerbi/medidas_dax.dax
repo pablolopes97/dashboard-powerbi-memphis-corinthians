@@ -1,0 +1,49 @@
+-- Tabela principal: fato_jogos_memphis
+Jogos = DISTINCTCOUNT(fato_jogos_memphis[jogo_id])
+
+Minutos = SUM(fato_jogos_memphis[minutos])
+
+Gols = SUM(fato_jogos_memphis[gols_memphis])
+
+Assistências = SUM(fato_jogos_memphis[assistencias_memphis])
+
+G+A = [Gols] + [Assistências]
+
+G+A / 90 = DIVIDE([G+A] * 90, [Minutos])
+
+Titularidades = SUM(fato_jogos_memphis[titular])
+
+Vitórias = CALCULATE([Jogos], fato_jogos_memphis[resultado] = "V")
+
+Empates = CALCULATE([Jogos], fato_jogos_memphis[resultado] = "E")
+
+Derrotas = CALCULATE([Jogos], fato_jogos_memphis[resultado] = "D")
+
+Pontos = SUM(fato_jogos_memphis[pontos])
+
+Pontos / Jogo = DIVIDE([Pontos], [Jogos])
+
+Aproveitamento % = DIVIDE([Pontos], [Jogos] * 3)
+
+Gols Pró = SUM(fato_jogos_memphis[gols_pro])
+
+Gols Contra = SUM(fato_jogos_memphis[gols_contra])
+
+Saldo de Gols = [Gols Pró] - [Gols Contra]
+
+Participação nos gols do time % = DIVIDE([G+A], [Gols Pró])
+
+Jogos com participação =
+CALCULATE(
+    [Jogos],
+    FILTER(
+        fato_jogos_memphis,
+        fato_jogos_memphis[gols_memphis] + fato_jogos_memphis[assistencias_memphis] > 0
+    )
+)
+
+PPG Casa = CALCULATE([Pontos / Jogo], fato_jogos_memphis[mando] = "Casa")
+
+PPG Fora = CALCULATE([Pontos / Jogo], fato_jogos_memphis[mando] = "Fora")
+
+PPG Mata-mata = CALCULATE([Pontos / Jogo], fato_jogos_memphis[mata_mata] = 1)
